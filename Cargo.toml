@@ -1,0 +1,13 @@
+[package]
+name = "toly"
+version = "0.1.0"
+edition = "2024"
+description = "toly solana tool"
+license = "MIT"
+repository = "https://github.com/1000xsh/toly"
+homepage = "https://1000x.sh"
+readme = "README.md"
+keywords = ["poh", "solana", "toly"]
+categories = ["development-tools"]
+
+[dependencies]
